@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FUNDEL 22 Años – Mes de Celebración y Gala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <picture>
+          <source srcset="assets/logo.png" type="image/png" />
+          <img src="assets/logo.svg" alt="FUNDEL" class="brand-logo" />
+        </picture>
+        <div class="brand-text">
+          <h1>FUNDEL</h1>
+          <span>22 años de trayectoria</span>
+        </div>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#gala">Gala</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Progreso de scroll -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- Hero alternativo ultra visual -->
+  <section id="inicio" class="hero hero-aurora" data-event-date="2025-11-29T17:00:00-05:00">
+    <canvas id="confetti"></canvas>
+    <div class="aurora">
+      <span class="aurora-blob"></span>
+      <span class="aurora-blob"></span>
+      <span class="aurora-blob"></span>
+    </div>
+    <div class="parallax">
+      <span class="parallax-layer layer-1"></span>
+      <span class="parallax-layer layer-2"></span>
+    </div>
+    <div class="container hero-aurora-grid">
+      <div class="hero-copy">
+        <div class="hero-brand">
+          <span class="brand-pill">FUNDEL</span>
+          <span class="brand-pill">22º Aniversario</span>
+        </div>
+        <h2 class="hero-title gradient-text nowrap">Inicia la celebración de nuestros 22 años de excelencia</h2>
+        <p>Celebramos juntos 22 años. Efectos en vivo y experiencia especial.</p>
+        <div class="countdown" aria-live="polite">
+          <div><strong id="cd-days">00</strong><span>Días</span></div>
+          <div><strong id="cd-hours">00</strong><span>Horas</span></div>
+          <div><strong id="cd-mins">00</strong><span>Min</span></div>
+          <div><strong id="cd-secs">00</strong><span>Seg</span></div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#gala" class="btn-primary magnetic" id="btn-rsvp">Confirmar asistencia</a>
+          <a href="#agenda" class="btn-secondary magnetic">Ver agenda</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">Formato especial</span>
+          <span class="badge">Efectos y microinteracciones</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="tilt-card">
+          <i class="fas fa-star"></i>
+          <h3>Celebración 22</h3>
+          <p>Diseño con auroras, parallax y más.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Experiencias FUNDEL ·</span>
+        <span>22 años ·</span>
+        <span>Gala 29 de Noviembre ·</span>
+        <span>Noche de Gala 29 de Noviembre ·</span>
+        <span>Premiaciones ·</span>
+        <span>Dress code elegante ·</span>
+        <span>Ambato FUNDEL ·</span>
+        <span>¡Sorteo: viaje todo pagado a Mompiche! ·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destacados visuales -->
+  <section id="destacados" class="destacados">
+    <div class="container">
+      <div class="section-head">
+        <h2>Lo más WOW del mes</h2>
+        <p>Microinteracciones, efectos y momentos que no te quieres perder.</p>
+      </div>
+      <div class="destacados-grid">
+        <article class="tilt-card shimmer" data-reveal>
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Efectos en tiempo real</h3>
+          <p>Parallax, auroras y confeti reactivo.</p>
+        </article>
+        <article class="tilt-card shimmer" data-reveal>
+          <i class="fa-solid fa-masks-theater"></i>
+          <h3>Fiesta de Gala</h3>
+          <p>Premiaciones, show y dress code elegante.</p>
+        </article>
+        <article class="tilt-card shimmer" data-reveal>
+          <i class="fa-solid fa-hand-sparkles"></i>
+          <h3>Experiencias FUNDEL</h3>
+          <p>Actividades diseñadas para el equipo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agenda del mes -->
+  <section id="agenda" class="agenda">
+    <div class="container">
+      <div class="section-head">
+        <h2>Agenda del Mes</h2>
+        <p>Actividades y eventos de celebración del Aniversario 22.</p>
+      </div>
+      <div class="timeline">
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">15 de noviembre – 9:00 – 12:00 (Todas las sedes)</span><h3>“Arrancamos el Aniversario 22: Preparativos Oficiales”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">17 de noviembre – 09:00 (Todas las sedes)</span><h3>“¡Inicia la Semana de Celebración FUNDEL 22!”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">18 de noviembre – 10:00 – 12:30 (Ambato)</span><h3>“Mujeres que Transforman: Conferencia Inspiradora”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">19 de noviembre – 06:00 – 18:30 (Quito)</span><h3>“Gira Académica PRONAVID – Formación en Territorio”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">19 de noviembre – 15:00 (Todas las sedes)</span><h3>“Tarde de Café y Reconocimiento Docente”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">20 de noviembre – 09:00 (Latacunga)</span><h3>“Encuentro Preuniversitario FUNDEL en el Municipio”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">21 de noviembre – 10:00 – 12:00 (Ambato)</span><h3>“Jornada Institucional de Salud y Bienestar”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">22 de noviembre – Según jornada (Todas las sedes)</span><h3>“Gran Día del Estudiante FUNDEL – Fiesta Aniversario”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">25 de noviembre – 15:00 – 18:00 (Ambato)</span><h3>“Voces Valientes: Conferencia contra la Violencia a la Mujer”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">26 de noviembre – 08:00 – 12:00 (Latacunga)</span><h3>“Homenaje al Fundador y Acción de Gracias”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">27 de noviembre – 16:00 – 18:00 (Latacunga)</span><h3>“Contabilidad Práctica para Emprender”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">27 de noviembre – 16:00 (Ambato)</span><h3>“Descubre la IA: Innovación para Todos”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">28 de noviembre – 08:00 (Ambato)</span><h3>“Rumbaterapia y Bienestar en Movimiento”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">28 de noviembre – 16:00 (Ambato)</span><h3>“Chocolate para el Alma: Conferencia Inspiradora”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">29 de noviembre – 10:00 – 12:00 (Latacunga)</span><h3>“Jornada de Salud Comunitaria – Edición Latacunga”</h3></div>
+        </article>
+        <article class="time-card" data-reveal>
+          <div class="time-head"><span class="pill">30 de noviembre – 17:00 (Ambato)</span><h3>“Gala Aniversario 22: Noche de Elegancia y Reconocimiento”</h3></div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Fiesta de Gala -->
+  <section id="gala" class="gala">
+    <div class="container">
+      <div class="section-head">
+        <h2>Fiesta de Gala</h2>
+        <p>La gran noche que corona nuestro mes de celebración.</p>
+      </div>
+      <div class="gala-grid">
+        <div class="gala-info card" data-reveal>
+          <ul class="gala-data">
+            <li><i class="fa-solid fa-calendar"></i> Fecha: <strong>29 Nov, 5pm</strong></li>
+            <li><i class="fa-solid fa-location-dot"></i> Lugar: <strong>Ambato FUNDEL</strong></li>
+            <li><i class="fa-solid fa-user-tie"></i> Dress code: <strong>Elegante</strong></li>
+            <li><i class="fa-solid fa-user-group"></i> Acompañantes: <strong>No permitidos</strong></li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn-primary" href="https://wa.link/319f2m" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+          </div>
+          <div class="highlight" style="margin-top:1rem">
+            <i class="fa-solid fa-plane-departure"></i>
+            <strong>Solo por asistir a la Gala participas en un sorteo</strong>
+            <span>de viaje todo pagado a <b>Mompiche</b> (playa privada)</span>
+          </div>
+        </div>
+        <div class="gala-visual card glass" data-reveal>
+          <i class="fa-solid fa-masks-theater"></i>
+          <p>Show, premiaciones y momentos inolvidables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>¿Puedo llevar acompañante?</summary>
+          <p>No, no pueden llevar acompañante.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Hay estacionamiento?</summary>
+          <p>Se informará la logística y accesos una semana antes.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Código de vestimenta?</summary>
+          <p>Elegante. Te enviaremos referencias.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contacto">
+    <div class="container contacto-grid">
+      <div class="contact-copy">
+        <h2>RSVP y coordinación</h2>
+        <p>Confirma tu asistencia o solicita información del mes de celebración.</p>
+        <ul class="contact-data">
+          <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/593999999999" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@fundel.ec">info@fundel.ec</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> Ambato, Ecuador</li>
+        </ul>
+      </div>
+      <form class="contact-form">
+        <div class="form-group"><input type="text" placeholder="Tu nombre" required></div>
+        <div class="form-group"><input type="email" placeholder="Tu email" required></div>
+        <div class="form-group"><input type="tel" placeholder="Tu teléfono"></div>
+        <div class="form-group"><select required>
+          <option value="" disabled selected>Motivo del contacto</option>
+          <option>RSVP Gala</option>
+          <option>Agenda del mes</option>
+          <option>Logística</option>
+        </select></div>
+        <div class="form-group"><textarea rows="4" placeholder="Mensaje"></textarea></div>
+        <button type="submit" class="btn-primary">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>FUNDEL</h3>
+        <p>22 años celebrando logros y crecimiento.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#agenda">Agenda</a></li>
+          <li><a href="#gala">Gala</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p><a href="mailto:info@fundel.ec">info@fundel.ec</a></p>
+        <p><a href="https://wa.me/593999999999" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FUNDEL. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
